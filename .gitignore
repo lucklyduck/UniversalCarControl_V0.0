@@ -1,0 +1,9 @@
+*.lst
+*.o
+*.d
+*.axf
+*.map
+*.hex
+*.bin
+*.uvguix.*
+*.uvgui.*
